@@ -31,6 +31,8 @@
 ## Ссылка
 [в сибирь](https://online-edu.mirea.ru/mod/folder/view.php?id=888415)
 
+[другая страница вики]()
+
 ## Крутая картинка
 
 ![Покемон](https://avatars.mds.yandex.net/i?id=03f2764f779129e80e166b843c3397bc_l-5887629-images-thumbs&n=13)
